@@ -71,7 +71,7 @@
     "@angular/cli": "^20.3.9",
     "@angular/compiler-cli": "^20.3.9",
     "@decaf-ts/cli": "latest",
-    "@decaf-ts/utils": "latest",
+    "@decaf-ts/utils": "^2.3.0",
     "@faker-js/faker": "^10.1.0",
     "@ionic/angular-toolkit": "^12.1.1",
     "@playwright/test": "^1.58.2",

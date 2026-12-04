@@ -85,22 +85,35 @@
   },
   "homepage": "https://github.com/decaf-ts/ts-workspace#readme",
   "devDependencies": {
-    "@decaf-ts/utils": "latest",
-    "@faker-js/faker": "^9.9.0",
+    "@decaf-ts/utils": "^2.3.0",
+    "@faker-js/faker": "^10.6.0",
     "@ionic/angular-toolkit": "^12.3.0",
     "@types/node": "^24.5.0"
   },
   "dependencies": {
     "@decaf-ts/cli": "latest",
-    "@decaf-ts/core": "latest",
+    "@decaf-ts/core": "^1.0.0",
     "@decaf-ts/db-decorators": "latest",
     "@decaf-ts/decorator-validation": "latest",
-    "@decaf-ts/for-angular": "latest",
+    "@decaf-ts/for-angular": "^0.16.1",
     "@decaf-ts/logging": "latest",
     "@decaf-ts/ui-decorators": "latest"
   },
   "overrides": {
+    "@angular/core": "^21.2.27",
+    "@angular/common": "^21.2.27",
+    "@angular/compiler": "^21.2.27",
+    "@angular/forms": "^21.2.27",
+    "@angular/platform-browser": "^21.2.27",
+    "@angular/platform-browser-dynamic": "^21.2.27",
+    "@angular/animations": "^21.2.27",
+    "@angular/router": "^21.2.27",
     "test-exclude": "^7.0.2",
-    "brace-expansion": "^5.0.8"
+    "brace-expansion": "^5.0.8",
+    "glob": "^14.0.7",
+    "minimatch": "^11.0.10",
+    "cross-spawn": "^7.1.2",
+    "terser": "^5.51.4",
+    "follow-redirects": "^1.16.3"
   }
 }
