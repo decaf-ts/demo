@@ -1,4 +1,4 @@
-[![Banner](./workdocs/assets/Banner.png)](https://decaf-ts.github.io/demo/)
+[![Banner](./workdocs/assets/decaf-logo.svg)](https://decaf-ts.github.io/demo/)
 ## Typescript Template
 
 This repository is meant to provide an enterprise template for any standard Typescript project
