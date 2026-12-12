@@ -2,7 +2,7 @@
   "name": "@decaf-ts/demo-angular-ew",
   "version": "0.0.1",
   "author": "Tiago Venceslau",
-  "license": "MIT",
+  "license": "MPL-2.0",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/decaf-ts/demo.git"
